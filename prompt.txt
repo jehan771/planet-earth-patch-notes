@@ -1,0 +1,1 @@
+Known issue: the check-engine light only comes on after the warranty expires.
